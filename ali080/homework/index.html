@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alex Morgan - CV</title>
+  <title>Mia Hartwell - CV</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -18,6 +18,16 @@
       color: #fff;
       text-align: center;
       padding: 40px 20px;
+    }
+    .photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 4px solid #fff;
+      background: #fff;
+      margin-bottom: 12px;
     }
     header h1 { margin: 0 0 5px; font-size: 2.2rem; }
     header h2 { margin: 0; font-weight: normal; color: #b8d0ee; }
@@ -51,13 +61,20 @@
       border-radius: 15px;
       font-size: 0.9rem;
     }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e0e4ea; }
+    th { background: #e3ecf8; color: #1f3a5f; }
+    .bar { background: #e3ecf8; border-radius: 10px; height: 10px; width: 100%; }
+    .bar div { background: #1f3a5f; height: 10px; border-radius: 10px; }
+    a { color: #1f3a5f; }
     footer { text-align: center; color: #777; padding: 15px; font-size: 0.85rem; }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Alex Morgan</h1>
+    <img class="photo" src="profile.jpg" alt="Profile picture of Mia Hartwell">
+    <h1>Mia Hartwell</h1>
     <h2>Junior Software Engineer | Computer Vision Enthusiast</h2>
   </header>
 
@@ -96,6 +113,18 @@
       </div>
     </section>
 
+    <section id="skill-levels">
+      <h3>Skill Levels</h3>
+      <table>
+        <tr><th>Skill</th><th>Level</th><th style="width:40%">Proficiency</th></tr>
+        <tr><td>Python</td><td>Advanced</td><td><div class="bar"><div style="width:90%"></div></div></td></tr>
+        <tr><td>HTML/CSS</td><td>Intermediate</td><td><div class="bar"><div style="width:70%"></div></div></td></tr>
+        <tr><td>JavaScript</td><td>Intermediate</td><td><div class="bar"><div style="width:65%"></div></div></td></tr>
+        <tr><td>OpenCV / PyTorch</td><td>Intermediate</td><td><div class="bar"><div style="width:75%"></div></div></td></tr>
+        <tr><td>Git &amp; GitHub</td><td>Intermediate</td><td><div class="bar"><div style="width:70%"></div></div></td></tr>
+      </table>
+    </section>
+
     <section id="experience">
       <h3>Work Experience</h3>
       <h4>Software Developer Intern</h4>
@@ -127,18 +156,52 @@
       <p>A simple to-do web application with user login, built with Flask and SQLite.</p>
     </section>
 
+    <section id="certifications">
+      <h3>Certifications</h3>
+      <ul>
+        <li>Machine Learning Fundamentals - Example Learning Academy, 2023</li>
+        <li>Python for Data Analysis - Example Online Courses, 2022</li>
+        <li>Web Development Bootcamp - CodeNest, 2022</li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h3>Awards</h3>
+      <ul>
+        <li>Dean's List, Northvale University (2022, 2023)</li>
+        <li>1st Place, Northvale Hackathon 2023</li>
+        <li>Best Intern Project, BrightByte Solutions (2023)</li>
+      </ul>
+    </section>
+
+    <section id="languages">
+      <h3>Languages</h3>
+      <ul>
+        <li>English - Fluent</li>
+        <li>Spanish - Intermediate</li>
+        <li>French - Basic</li>
+      </ul>
+    </section>
+
+    <section id="hobbies">
+      <h3>Hobbies and Interests</h3>
+      <div class="skills">
+        <span>Photography</span><span>Hiking</span><span>Reading</span><span>Chess</span><span>Drawing</span>
+      </div>
+    </section>
+
     <section id="contact">
       <h3>Contact Information</h3>
       <ul>
-        <li>Email: <a href="mailto:alex@example.com">alex@example.com</a></li>
+        <li>Email: <a href="mailto:mia@example.com">mia@example.com</a></li>
         <li>Phone: +000 000 000 000 (fictional)</li>
         <li>Location: Example City, Exampleland</li>
-        <li>GitHub: github.com/alex-morgan-example</li>
+        <li>GitHub: github.com/mia-hartwell-example</li>
       </ul>
     </section>
   </main>
 
-  <footer>&copy; 2026 Alex Morgan - Fictional CV for Homework 3</footer>
+  <footer>&copy; 2026 Mia Hartwell - Fictional CV for Homework 3</footer>
 
 </body>
 </html>
