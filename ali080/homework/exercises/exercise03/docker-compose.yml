@@ -1,0 +1,33 @@
+services:
+  db:
+    image: docker.m.daocloud.io/library/mysql:8.0
+    container_name: students-db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass123
+      MYSQL_DATABASE: studentsdb
+      MYSQL_USER: studentuser
+      MYSQL_PASSWORD: studentpass123
+    volumes:
+      - students_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-prootpass123"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  web:
+    build: .
+    container_name: students-web
+    ports:
+      - "8083:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: studentsdb
+      DB_USER: studentuser
+      DB_PASSWORD: studentpass123
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  students_data:
